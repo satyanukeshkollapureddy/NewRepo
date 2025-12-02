@@ -1,0 +1,21 @@
+Project Overview Document
+=========================
+
+1. Introduction
+This is a sample text document created for Git and GitHub practice.
+You can use this file to test git add, commit, push, and merge commands.
+
+2. Requirements
+- The file should be added to a Git repository.
+- A commit message should describe why the file was added.
+- The file should be pushed to GitHub for demonstration.
+
+3. Notes
+This is only a practice file. You can edit it, create branches, merge changes,
+and test how Git handles updates and conflicts.
+
+4. Conclusion
+Git and GitHub are powerful tools for version control.
+This file helps you practice the basic workflow.
+
+Thank you!
